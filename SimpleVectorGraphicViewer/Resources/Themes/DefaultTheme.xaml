@@ -1,0 +1,35 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:local="clr-namespace:SimpleVectorGraphicViewer.Services">
+
+    <!--Services-->
+    <local:ColorToSolidColorBrushConverter x:Key="ColorToSolidColorBrushConverter"/>
+
+    <!-- Color Palette -->
+    <Color x:Key="PrimaryButtonBackground">#313D4A</Color>
+    <Color x:Key="PrimaryButtonHover">#1E2A37</Color>
+    <Color x:Key="CanvasBackground">#C3C0C3</Color>
+    <Color x:Key="TextColor">#E1EBF9</Color>
+    <Color x:Key="RibbonBackground">#313D4A</Color>
+    <Color x:Key="StatusBarBackground">#394552</Color>
+    <Color x:Key="StatusBarText">#BCC8D1</Color>
+    <Color x:Key="CanvasThemeDefault">#F0F0F0</Color>
+    <!-- Açık gri, default -->
+    <Color x:Key="CanvasThemeLight">#FAFAFA</Color>
+    <!-- Beyaz CAD canvas -->
+    <Color x:Key="CanvasThemeDark">#1E2A37</Color>
+    <!-- Koyu tema -->
+
+    <!-- Brushes from Colors -->
+    <SolidColorBrush x:Key="PrimaryButtonBackgroundBrush" Color="{StaticResource PrimaryButtonBackground}"/>
+    <SolidColorBrush x:Key="PrimaryButtonHoverBrush" Color="{StaticResource PrimaryButtonHover}"/>
+    <SolidColorBrush x:Key="CanvasBackgroundBrush" Color="{StaticResource CanvasBackground}"/>
+    <SolidColorBrush x:Key="TextColorBrush" Color="{StaticResource TextColor}"/>
+    <SolidColorBrush x:Key="RibbonBackgroundBrush" Color="{StaticResource RibbonBackground}"/>
+    <SolidColorBrush x:Key="StatusBarBackgroundBrush" Color="{StaticResource StatusBarBackground}"/>
+    <SolidColorBrush x:Key="StatusBarTextBrush" Color="{StaticResource StatusBarText}"/>
+    <SolidColorBrush x:Key="CanvasThemeDefaultBrush" Color="{StaticResource CanvasThemeDefault}"/>
+    <SolidColorBrush x:Key="CanvasThemeLightBrush" Color="{StaticResource CanvasThemeLight}"/>
+    <SolidColorBrush x:Key="CanvasThemeDarkBrush" Color="{StaticResource CanvasThemeDark}"/>
+
+</ResourceDictionary>
